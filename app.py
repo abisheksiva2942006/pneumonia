@@ -10,7 +10,7 @@ import tensorflow as tf
 # MODEL PATH
 # ---------------------------------------------------
 
-MODEL_PATH = r"C:\pnemonia app\pneumonia_model.h5"
+MODEL_PATH = "pneumonia_model.h5"
 
 # ---------------------------------------------------
 # LOAD MODEL FUNCTION
@@ -123,6 +123,6 @@ demo = gr.Interface(
 # ---------------------------------------------------
 
 demo.launch(
-    server_name="127.0.0.1",
+    server_name="0.0.0.0",
     server_port=7860
 )
