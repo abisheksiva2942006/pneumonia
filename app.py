@@ -10,7 +10,7 @@ import tensorflow as tf
 # MODEL PATH
 # ---------------------------------------------------
 
-MODEL_PATH = "pneumonia_model (1).h5"
+MODEL_PATH = "pneumonia_model.h5"
 
 # ---------------------------------------------------
 # LOAD MODEL FUNCTION
