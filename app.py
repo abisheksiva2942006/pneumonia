@@ -10,7 +10,7 @@ import tensorflow as tf
 # MODEL PATH
 # ---------------------------------------------------
 
-MODEL_PATH = "pneumonia_model.h5"
+MODEL_PATH = "pneumonia_model (1).h5"
 
 # ---------------------------------------------------
 # LOAD MODEL FUNCTION
@@ -124,5 +124,5 @@ demo = gr.Interface(
 
 demo.launch(
     server_name="0.0.0.0",
-    server_port=7860
+    server_port=int(os.environ.get("PORT", "7860"))
 )
